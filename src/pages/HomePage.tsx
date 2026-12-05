@@ -4,6 +4,7 @@ import FeaturesExpandCards from "@/components/sections/features/FeaturesExpandCa
 import GalleryParticleYard from "@/components/sections/gallery/GalleryParticleYard";
 import TestimonialParticleRoad from "@/components/sections/testimonial/TestimonialParticleRoad";
 import FaqLimeAccordion from "@/components/sections/faq/FaqLimeAccordion";
+import PracticeLocationsMap from "@/components/sections/locations/PracticeLocationsMap";
 import ContactDarkFormCardTerminal from "@/components/sections/contact/ContactDarkFormCardTerminal";
 import ParticleYardStage from "@/components/kit/ParticleYardStage";
 import LoaderNotchSplit from "@/components/loaders/LoaderNotchSplit";
@@ -64,9 +65,9 @@ export default function HomePage() {
 
       <div id="platform" data-webild-section="FeaturesExpandCards" data-webild-section-id="FeaturesExpandCards-1" data-section="platform" data-gallery>
         <FeaturesExpandCards
-          label="Surgical Expertise & Interactive Anatomy"
+          label="Specialised Surgical Expertise"
           title="Specialised hand & upper limb procedures"
-          description="Interactive anatomical visualisations detailing target structures, nerve pathways, and surgical techniques. Educational visualization for patient understanding."
+          description="Detailed anatomical visualisations detailing target structures, nerve pathways, and surgical techniques for patient understanding."
           items={[
             {
               label: "Trauma & Fractures",
@@ -97,8 +98,8 @@ export default function HomePage() {
               title: "Paediatric Hand Surgery",
               description: "Meticulous reconstructive procedures for paediatric upper limb congenital differences, including polydactyly correction and syndactyly web separation.",
               anatomyTag: "Polydactyly & Syndactyly Reconstruction",
-              imageSrc: "https://img.b2bpic.net/free-photo/skeleton-lying-with-hand-leg-up_23-2147908313.jpg",
-              imageAlt: "Skeleton lying with hand and leg up",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3MywIX0FuDFkHMrkLV3FLjCphYb/uploaded-1796467920889-na188ba3.jpg",
+              imageAlt: "Dr Phumza Mshuqwana performing paediatric hand surgery in operating theatre",
               cta: {
                 text: "Book consultation",
                 href: "#contact"
@@ -121,8 +122,8 @@ export default function HomePage() {
               title: "Reconstructive Tendon Transfers",
               description: "Reconstructive tendon and nerve transfers to re-establish active finger motion, thumb opposition, and precision pinch strength after nerve injury.",
               anatomyTag: "Flexor & Extensor Reconstructive Pathways",
-              imageSrc: "https://img.b2bpic.net/free-photo/osteopathy-patient-getting-treatment-massage_23-2149159094.jpg?_wi=1",
-              imageAlt: "human hand tendon transfer anatomical diagram",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3MywIX0FuDFkHMrkLV3FLjCphYb/uploaded-1796467920890-qttwv5af.jpg",
+              imageAlt: "Dr Phumza Mshuqwana operating in theatre for reconstructive tendon transfer",
               cta: {
                 text: "Book consultation",
                 href: "#contact"
@@ -208,14 +209,18 @@ export default function HomePage() {
             },
             {
               title: "How are urgent surgical emergencies handled?",
-              description: "For acute hand trauma or urgent clinical cases, healthcare practitioners and patients may contact our dedicated clinician line directly."
+              description: "For acute hand trauma or urgent clinical cases, healthcare practitioners and patients may contact our dedicated rooms consultation line directly at 011 365 1565 or WhatsApp 082 307 6522."
             },
             {
               title: "Where are practice consultation rooms located?",
-              description: "Primary consultations take place at Netcare N17 Hospital in Springs, with additional sessional rooms at Netcare Sunward Park and Life Dalview Hospital."
+              description: "Primary consultations take place at Netcare N17 Hospital in Springs (Tonk Meter Drive), with additional sessional rooms at Netcare Sunward Park and Life Dalview Hospital."
             }
           ]}
         />
+      </div>
+
+      <div id="locations" data-webild-section="PracticeLocationsMap" data-webild-section-id="PracticeLocationsMap-1" data-section="locations">
+        <PracticeLocationsMap />
       </div>
 
       <div id="contact" data-webild-section="ContactDarkFormCardTerminal" data-webild-section-id="ContactDarkFormCardTerminal-1" data-section="contact">
@@ -227,7 +232,7 @@ export default function HomePage() {
           items={[
             "Reception confirms appointment time and facility location",
             "Bring your South African ID, medical aid details, and referral notes",
-            "Comprehensive clinical examination and educational anatomy discussion"
+            "Comprehensive clinical examination and surgical consultation discussion"
           ]}
           note="All South African medical aids & COIDA accepted"
           topics={[
@@ -251,14 +256,14 @@ export default function HomePage() {
           placeholders={{
             name: "e.g. Dr Phumza Mshuqwana Patient",
             role: "e.g. Patient or Referring GP",
-            phone: "0828203423",
+            phone: "082 307 6522",
             email: "reception@drmshuqwana.co.za",
             company: "e.g. Discovery Health / Private",
             topic: "Select surgical enquiry area"
           }}
           successText="Thank you. Receptionist Faith will contact you shortly to confirm your consultation schedule."
           sendingText="Sending request..."
-          errorText="Unable to send. Please call 0113651565 directly."
+          errorText="Unable to send. Please call direct consultation line 011 365 1565 or WhatsApp 082 307 6522 directly."
         />
       </div>
     </>

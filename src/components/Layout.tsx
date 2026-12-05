@@ -14,7 +14,7 @@ const physicianSchema = {
   ],
   "image": "https://storage.googleapis.com/webild/users/user_3MywIX0FuDFkHMrkLV3FLjCphYb/uploaded-1796458186058-7oxbw2dp.jpg",
   "description": "Dr Phumza Mshuqwana is a South African specialist orthopaedic and hand surgeon providing precision surgical care for hand and wrist trauma, nerve compression releases, paediatric hand differences, and reconstructive tendon transfers.",
-  "telephone": "",
+  "telephone": "011 365 1565",
   "url": "https://drmshuqwana.co.za",
   "address": {
     "@type": "PostalAddress",
@@ -48,6 +48,7 @@ export default function Layout() {
       <header data-webild-section="Header">
         <NavbarGlassPlate
           brand="Dr Phumza Mshuqwana"
+          logoSrc="https://storage.googleapis.com/webild/users/user_3MywIX0FuDFkHMrkLV3FLjCphYb/uploaded-1796458185252-unwrfpao.jpg"
           navItems={[
             {
               name: "Surgical Expertise",
@@ -56,6 +57,10 @@ export default function Layout() {
             {
               name: "About Dr Mshuqwana",
               href: "#about"
+            },
+            {
+              name: "Practice Sites",
+              href: "#locations"
             },
             {
               name: "Clinical Distinction",
@@ -72,7 +77,7 @@ export default function Layout() {
           }}
           secondaryButton={{
             text: "WhatsApp Reception",
-            href: "https://wa.me/27828203423?text=Hello%20Dr%20Mshuqwana%20Practice%2C%20I%20would%20like%20to%20request%20a%20consultation"
+            href: "https://wa.me/27823076522?text=Hello%20Dr%20Mshuqwana%20Practice%2C%20I%20would%20like%20to%20request%20a%20consultation"
           }}
         />
       </header>
@@ -82,10 +87,10 @@ export default function Layout() {
 
       {/* Sticky Floating WhatsApp Button */}
       <a
-        href="https://wa.me/27828203423?text=Hello%20Dr%20Mshuqwana%20Practice%2C%20I%20would%20like%20to%20request%20a%20consultation"
+        href="https://wa.me/27823076522?text=Hello%20Dr%20Mshuqwana%20Practice%2C%20I%20would%20like%20to%20request%20a%20consultation"
         target="_blank"
         rel="noopener noreferrer"
-        aria-label="Contact Dr Mshuqwana practice reception on WhatsApp"
+        aria-label="Contact Dr Mshuqwana practice reception on WhatsApp 0823076522"
         className="fixed bottom-6 right-6 z-50 flex items-center gap-2.5 rounded-full bg-[#25D366] px-4 py-3 font-mono text-xs uppercase tracking-wider text-white shadow-2xl transition-all duration-300 hover:scale-105 hover:bg-[#20ba5a] focus-visible:outline-2 focus-visible:outline-offset-2"
       >
         <svg className="size-5 fill-current shrink-0" viewBox="0 0 24 24" aria-hidden="true">
@@ -97,7 +102,8 @@ export default function Layout() {
       <footer data-webild-section="Footer" data-section="footer">
         <FooterNotchReveal
           brand="Dr Phumza Mshuqwana"
-          note="Specialist orthopaedic and hand surgeon offering precision surgical care for hand trauma, nerve compression releases, and paediatric hand reconstruction in Springs and Benoni."
+          logoSrc="https://storage.googleapis.com/webild/users/user_3MywIX0FuDFkHMrkLV3FLjCphYb/uploaded-1796458185252-unwrfpao.jpg"
+          note="Specialist orthopaedic and hand surgeon offering precision surgical care for hand trauma, nerve compression releases, and paediatric hand reconstruction across Gauteng."
           columns={[
             {
               title: "Surgical Expertise",
@@ -136,6 +142,10 @@ export default function Layout() {
                   href: "#about"
                 },
                 {
+                  text: "Practice Locations & Maps",
+                  href: "#locations"
+                },
+                {
                   text: "Clinical Distinction",
                   href: "#work"
                 },
@@ -154,15 +164,15 @@ export default function Layout() {
               links: [
                 {
                   text: "Netcare N17 Hospital (Springs)",
-                  href: "#contact"
+                  href: "#locations"
                 },
                 {
                   text: "Netcare Sunward Park",
-                  href: "#contact"
+                  href: "#locations"
                 },
                 {
                   text: "Life Dalview Hospital",
-                  href: "#contact"
+                  href: "#locations"
                 },
                 {
                   text: "Book Consultation",
@@ -173,12 +183,12 @@ export default function Layout() {
           ]}
           socials={[
             {
-              text: "WhatsApp Reception",
-              href: "https://wa.me/27828203423?text=Hello%20Dr%20Mshuqwana%20Practice%2C%20I%20would%20like%20to%20request%20a%20consultation"
+              text: "WhatsApp 082 307 6522",
+              href: "https://wa.me/27823076522?text=Hello%20Dr%20Mshuqwana%20Practice%2C%20I%20would%20like%20to%20request%20a%20consultation"
             },
             {
-              text: "Urgent Clinician Line",
-              href: "tel:0828203423"
+              text: "Rooms Direct: 011 365 1565",
+              href: "tel:0113651565"
             }
           ]}
           copyright="© 2026 Dr Phumza Mshuqwana. Specialist Orthopaedic & Hand Surgeon. drmshuqwana.co.za"

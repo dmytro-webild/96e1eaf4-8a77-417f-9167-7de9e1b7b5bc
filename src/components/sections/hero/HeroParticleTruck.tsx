@@ -86,6 +86,24 @@ const HeroParticleTruck = ({
         )}
       >
         <div data-particle-text className="flex flex-col items-start text-left">
+          <motion.div
+            initial={reduce ? false : { opacity: 0, scale: 0.95 }}
+            animate={{ opacity: 1, scale: 1 }}
+            transition={{ duration: 0.9, ease: EXPO_OUT, delay: introDelay - 0.2 }}
+            className="mb-[clamp(1rem,2vw,1.5rem)] flex items-center"
+          >
+            <div className="inline-flex items-center gap-3.5 rounded-2xl border border-accent/40 bg-[#090e38]/90 p-2.5 pr-6 backdrop-blur-md shadow-[0_0.75rem_2rem_rgba(0,0,0,0.5)]">
+              <img
+                src="https://storage.googleapis.com/webild/users/user_3MywIX0FuDFkHMrkLV3FLjCphYb/uploaded-1796458185252-unwrfpao.jpg"
+                alt="Dr Phumza Mshuqwana Specialist Practice Logo"
+                className="h-[3.5rem] sm:h-[4.25rem] w-auto max-w-[15rem] object-contain rounded-md"
+              />
+              <div className="flex flex-col text-left">
+                <span className="font-mono text-[11px] uppercase tracking-widest text-accent font-bold">Specialist Practice</span>
+                <span className="text-xs text-deep-foreground/90 font-medium">Orthopaedic & Hand Surgery</span>
+              </div>
+            </div>
+          </motion.div>
           {label && (
             <motion.div
               initial={reduce ? false : { opacity: 0, y: 12 }}
