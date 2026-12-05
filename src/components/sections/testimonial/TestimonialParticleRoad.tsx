@@ -55,18 +55,31 @@ const TestimonialParticleRoad = ({
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, amount: 0.6 }}
             transition={{ duration: kit.base, ease: kit.ease, delay: 0.15 }}
-            className="mt-[clamp(2rem,4vw,3rem)] flex max-w-full flex-col items-center gap-[1rem] border-t border-[color-mix(in_srgb,var(--deep-foreground)_20%,transparent)] pt-[clamp(1.25rem,2vw,1.75rem)] text-center sm:flex-row sm:text-left"
+            className="mt-[clamp(2rem,4vw,3rem)] flex max-w-full flex-col items-center gap-[1.5rem] border-t border-[color-mix(in_srgb,var(--deep-foreground)_20%,transparent)] pt-[clamp(1.5rem,3vw,2.5rem)] text-center sm:flex-row sm:items-center sm:text-left"
           >
-            {avatarSrc && <Media src={avatarSrc} alt={avatarAlt ?? name} loading="lazy" decoding="async" className="size-[3rem] shrink-0 rounded-full object-cover" />}
-            <div className="flex min-w-0 flex-col items-center gap-[0.375rem] sm:items-start">
-              <p className="text-[length:var(--text-body)] font-medium leading-[1.2] [overflow-wrap:anywhere]">{name}</p>
+            {avatarSrc && (
+              <div className="relative shrink-0 overflow-hidden rounded-[calc(var(--radius-card)*0.8)] border border-accent/30 shadow-[0_1.5rem_3rem_-0.75rem_rgba(0,0,0,0.5)]">
+                <Media
+                  src={avatarSrc}
+                  alt={avatarAlt ?? name}
+                  loading="lazy"
+                  decoding="async"
+                  className="h-[16rem] w-[13rem] object-cover object-top sm:h-[20rem] sm:w-[16rem] lg:h-[24rem] lg:w-[19rem]"
+                />
+              </div>
+            )}
+            <div className="flex min-w-0 flex-col items-center gap-[0.5rem] sm:items-start">
+              <p className="font-mono text-[length:var(--text-label)] font-semibold uppercase tracking-[var(--label-tracking)] text-accent">Specialist Practice Leadership</p>
+              <h3 className="text-[length:var(--text-h3)] font-semibold leading-[1.2] text-deep-foreground [font-family:var(--font-heading)] [overflow-wrap:anywhere]">{name}</h3>
               {meta && (
-                <div className="font-mono text-[length:var(--text-label)] uppercase leading-[1.3] tracking-[var(--label-tracking)] text-[color-mix(in_srgb,var(--deep-foreground)_65%,var(--deep))] [overflow-wrap:anywhere]">
-                  {role && <p className="inline">{role}</p>}
-                  {role && company && <p aria-hidden="true" className="inline">, </p>}
-                  {company && <p className="inline">{company}</p>}
+                <div className="font-mono text-[length:var(--text-label)] uppercase leading-[1.4] tracking-[var(--label-tracking)] text-[color-mix(in_srgb,var(--deep-foreground)_75%,var(--deep))] [overflow-wrap:anywhere]">
+                  {role && <p className="block">{role}</p>}
+                  {company && <p className="block text-accent/90">{company}</p>}
                 </div>
               )}
+              <p className="mt-2 max-w-[28rem] text-[length:var(--text-small)] leading-[1.4] text-deep-foreground/75">
+                HPCSA Registered Orthopaedic Surgeon (MP0700614 / Practice 1017888) with dedicated fellowship training in upper limb and microsurgery.
+              </p>
             </div>
           </motion.figcaption>
         </figure>

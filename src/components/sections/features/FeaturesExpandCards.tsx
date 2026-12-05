@@ -12,6 +12,7 @@ type Card = {
   label?: string;
   title: string;
   description: string;
+  anatomyTag?: string;
   imageSrc?: string;
   imageAlt?: string;
   cta?: { text: string; href: string };
@@ -134,6 +135,12 @@ const FeaturesExpandCards = ({ label, title, description, items, ariaLabel, clas
                       <p aria-hidden="true" className="inline">{pad(index + 1)}</p>
                       {card.label && <>{" "}<p className="inline">{card.label}</p></>}
                     </div>
+                    {card.anatomyTag && (
+                      <div style={rise(open, 1)} className="mt-2 inline-flex items-center gap-2 rounded-full bg-accent/20 px-3 py-1 font-mono text-[length:var(--text-label)] uppercase tracking-wider text-accent border border-accent/40 backdrop-blur-sm">
+                        <span className="size-2 rounded-full bg-accent animate-pulse" />
+                        <span>Anatomical Focus: {card.anatomyTag}</span>
+                      </div>
+                    )}
                     <h3
                       style={rise(open, 1)}
                       className="mt-3 text-balance text-[length:var(--text-h3)] leading-[1.15] xl:text-[length:var(--text-h2)] tracking-[-0.01em] [font-family:var(--font-heading)] [font-weight:var(--heading-weight)] [overflow-wrap:anywhere]"

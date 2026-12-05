@@ -13,7 +13,7 @@ export default function HomePage() {
     <>
       <ParticleYardStage
         introDelay={2.1}
-        variant="health"
+        variant="handAnatomy"
       />
 
       <LoaderNotchSplit
@@ -22,9 +22,9 @@ export default function HomePage() {
 
       <div id="home" data-webild-section="HeroParticleTruck" data-webild-section-id="HeroParticleTruck-1" data-section="home" data-scene>
         <HeroParticleTruck
-          label="Specialist Hand Surgery"
+          label="Orthopaedic & Hand Surgeon"
           title="Precision in every movement."
-          description="Restoring movement. Reclaiming independence. Specialist orthopaedic hand surgery by Dr Phumza Mshuqwana in Springs."
+          description="Restoring movement. Reclaiming independence. Specialist orthopaedic hand and upper limb surgery by Dr Phumza Mshuqwana. HPCSA Registered MP0700614 / Practice 1017888."
           primaryButton={{
             text: "Book consultation",
             href: "#contact"
@@ -39,23 +39,24 @@ export default function HomePage() {
 
       <div id="about" data-webild-section="AboutCentredStatementLogos" data-webild-section-id="AboutCentredStatementLogos-1" data-section="about">
         <AboutCentredStatementLogos
-          label="Surgical Distinction"
+          label="Surgical Distinction & Training"
           title="Dedicated upper limb expertise grounded in fellowship microsurgical training"
+          description="Dr Phumza Mshuqwana provides specialized clinical and surgical care across leading Gauteng hospital facilities, focusing on hand, wrist, peripheral nerve, and reconstructive surgery."
           items={[
             {
-              name: "HPCSA"
+              name: "HPCSA MP0700614"
             },
             {
-              name: "Baragwanath"
+              name: "Netcare N17 (Springs)"
             },
             {
-              name: "SMU University"
+              name: "Netcare Sunward Park"
             },
             {
-              name: "Netcare N17"
+              name: "Life Dalview Hospital"
             },
             {
-              name: "Life Dalview"
+              name: "Baragwanath Fellowship"
             }
           ]}
         />
@@ -63,49 +64,77 @@ export default function HomePage() {
 
       <div id="platform" data-webild-section="FeaturesExpandCards" data-webild-section-id="FeaturesExpandCards-1" data-section="platform" data-gallery>
         <FeaturesExpandCards
-          label="Surgical Expertise"
-          title="Specialised hand and upper limb surgery"
-          description="Targeted clinical and reconstructive procedures for complex trauma, nerve compression, and upper limb restoration."
+          label="Surgical Expertise & Interactive Anatomy"
+          title="Specialised hand & upper limb procedures"
+          description="Interactive anatomical visualisations detailing target structures, nerve pathways, and surgical techniques. Educational visualization for patient understanding."
           items={[
             {
-              label: "Trauma",
-              title: "Hand & Wrist",
-              description: "Precision fracture fixation, carpal instability restoration, and acute tendon repair following emergency upper limb injury.",
-              imageSrc: "https://storage.googleapis.com/webild/users/user_3MywIX0FuDFkHMrkLV3FLjCphYb/uploaded-1796458185788-1n1s8hm1.jpg",
-              imageAlt: "Hand & Wrist",
+              label: "Trauma & Fractures",
+              title: "Hand & Wrist Trauma",
+              description: "Precision fracture fixation, carpal instability restoration, joint realignment, and acute tendon repair following emergency hand or wrist trauma.",
+              anatomyTag: "Metacarpals, Carpals & Radius Fractures",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3MywIX0FuDFkHMrkLV3FLjCphYb/uploaded-1796461157560-9hewoc1t.jpg",
+              imageAlt: "Hand and wrist trauma anatomical X-ray visualization",
               cta: {
                 text: "Book consultation",
                 href: "#contact"
               }
             },
             {
-              label: "Nerves",
-              title: "Tunnel Release",
-              description: "Targeted nerve decompression surgery relieving chronic carpal and cubital tunnel numbness, tingling, and motor weakness.",
-              imageSrc: "https://img.b2bpic.net/free-photo/osteopathy-patient-getting-treatment-massage_23-2149159094.jpg",
-              imageAlt: "Osteopathy patient getting treatment massage",
+              label: "Nerve Compression",
+              title: "Carpal & Cubital Release",
+              description: "Targeted decompression of the median nerve at the carpal tunnel and ulnar nerve at the cubital tunnel to relieve chronic numbness, tingling, and motor weakness.",
+              anatomyTag: "Median & Ulnar Nerve Pathways",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3MywIX0FuDFkHMrkLV3FLjCphYb/uploaded-1796461157561-v7n70vxw.jpg",
+              imageAlt: "Upper limb nerve and vascular anatomical visualization",
               cta: {
                 text: "Book consultation",
                 href: "#contact"
               }
             },
             {
-              label: "Paediatric",
-              title: "Congenital Care",
-              description: "Reconstructive procedures for congenital limb differences, including meticulous polydactyly correction and syndactyly release.",
-              imageSrc: "https://img.b2bpic.net/free-photo/beautiful-sensitive-hands-concept_23-2149535950.jpg",
-              imageAlt: "Beautiful and sensitive hands concept",
+              label: "Congenital Care",
+              title: "Paediatric Hand Surgery",
+              description: "Meticulous reconstructive procedures for paediatric upper limb congenital differences, including polydactyly correction and syndactyly web separation.",
+              anatomyTag: "Polydactyly & Syndactyly Reconstruction",
+              imageSrc: "photo://paediatric hand surgery polydactyly syndactyly anatomical diagram",
+              imageAlt: "Paediatric hand anatomy illustration",
               cta: {
                 text: "Book consultation",
                 href: "#contact"
               }
             },
             {
-              label: "Reconstruction",
-              title: "Tendon Transfers",
-              description: "Restorative tendon and nerve transfers to re-establish function, thumb arthritis stability, and precision grip strength.",
-              imageSrc: "https://img.b2bpic.net/free-photo/massage-with-four-hands-concept-healthcare-female-beauty-two-masseuses-make-double-massage-girl-woman-spa-salon_1157-44661.jpg",
-              imageAlt: "The massage with four hands. Concept of healthcare and female beauty. Two masseuses make a double  massage of a girl. Woman in a spa salon.",
+              label: "Tendon Sheath",
+              title: "De Quervain's Release",
+              description: "Surgical release of the first dorsal extensor compartment tendon sheath, relieving localized radial styloid pain and thumb movement restriction.",
+              anatomyTag: "1st Extensor Compartment & EPB/APL Sheath",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3MywIX0FuDFkHMrkLV3FLjCphYb/uploaded-1796461157562-g1sc5hzq.png",
+              imageAlt: "De Quervain extensor compartment anatomical graphic",
+              cta: {
+                text: "Book consultation",
+                href: "#contact"
+              }
+            },
+            {
+              label: "Functional Restoration",
+              title: "Reconstructive Tendon Transfers",
+              description: "Reconstructive tendon and nerve transfers to re-establish active finger motion, thumb opposition, and precision pinch strength after nerve injury.",
+              anatomyTag: "Flexor & Extensor Reconstructive Pathways",
+              imageSrc: "photo://human hand tendon transfer anatomical diagram",
+              imageAlt: "Tendon transfer anatomical illustration",
+              cta: {
+                text: "Book consultation",
+                href: "#contact"
+              }
+            },
+            {
+              label: "Joint Osteoarthritis",
+              title: "Thumb CMC Arthritis",
+              description: "Surgical trapeziectomy, ligament reconstruction, tendon interposition, and non-operative management of painful basal joint carpo-metacarpal arthritis.",
+              anatomyTag: "Trapeziometacarpal Saddle Joint",
+              imageSrc: "photo://thumb cmc joint arthritis anatomical illustration",
+              imageAlt: "Thumb carpo-metacarpal joint arthritis anatomical diagram",
               cta: {
                 text: "Book consultation",
                 href: "#contact"
@@ -117,29 +146,29 @@ export default function HomePage() {
 
       <div id="work" data-webild-section="GalleryParticleYard" data-webild-section-id="GalleryParticleYard-1" data-section="work">
         <GalleryParticleYard
-          label="Clinical distinction"
-          title="Surgical excellence and precision"
-          description="Fellowship-trained surgical care focused on delicate hand, wrist, and upper limb reconstruction."
+          label="Clinical Distinction"
+          title="Surgeon qualifications & practice scope"
+          description="Fellowship-trained surgical care focused on delicate hand, wrist, nerve, and upper limb reconstruction."
           items={[
             {
               value: "FC Orth",
               suffix: " (SA)",
-              label: "Specialist qualification"
+              label: "Specialist Orthopaedic Qualification"
+            },
+            {
+              value: "MBChB",
+              suffix: " | MMed",
+              label: "Medical & Master of Medicine Degrees"
             },
             {
               value: 4,
               suffix: " languages",
-              label: "Multilingual consultations"
-            },
-            {
-              value: 3,
-              suffix: " locations",
-              label: "Springs & Benoni clinics"
+              label: "Multilingual consultations (English, isiZulu, Sesotho, isiXhosa)"
             },
             {
               value: "HPCSA",
               suffix: " registered",
-              label: "Practice number 1017888"
+              label: "Practice 1017888 / MP0700614"
             }
           ]}
         />
@@ -147,42 +176,43 @@ export default function HomePage() {
 
       <div id="testimonial-particle-road-1" data-webild-section="TestimonialParticleRoad" data-webild-section-id="TestimonialParticleRoad-1" data-section="testimonial-particle-road-1">
         <TestimonialParticleRoad
-          label="Patient story"
-          quote="Dr Mshuqwana restored full mobility to my hand after nerve repair. Her surgical care was thorough and reassuring."
-          name="Jessica Barnes"
-          role="Hand Trauma Patient"
-          company="Springs Resident"
+          label="Specialist Practice Leadership"
+          quote="Restoring precise hand function requires meticulous microsurgical technique, transparent patient communication, and an unwavering commitment to individualised clinical care."
+          name="Dr Phumza Mshuqwana"
+          role="Specialist Orthopaedic & Hand Surgeon"
+          company="MBChB | FC Orth (SA) | MMed"
           avatarSrc="https://storage.googleapis.com/webild/users/user_3MywIX0FuDFkHMrkLV3FLjCphYb/uploaded-1796458186058-7oxbw2dp.jpg"
+          avatarAlt="Dr Phumza Mshuqwana professional photograph"
         />
       </div>
 
       <div id="faq-lime-accordion-1" data-webild-section="FaqLimeAccordion" data-webild-section-id="FaqLimeAccordion-1" data-section="faq-lime-accordion-1">
         <FaqLimeAccordion
-          label="Support"
-          title="Consultation details"
-          description="Clear guidelines on bookings, medical aid coverage, and urgent referrals."
-          contactLabel="Direct inquiries"
-          contactTitle="Have additional clinical or booking questions?"
+          label="Support & Practice Info"
+          title="Consultation & booking details"
+          description="Clear guidelines on appointment requests, medical aid coverage, and urgent referrals."
+          contactLabel="Direct enquiries"
+          contactTitle="Have clinical or consultation booking questions?"
           contactButton={{
             text: "Book consultation",
             href: "#contact"
           }}
           items={[
             {
-              title: "Which medical aids and funding options are accepted?",
-              description: "All medical aids, private paying patients, and COIDA injury-on-duty cases are accepted."
+              title: "Which medical aids and payment options are accepted?",
+              description: "All major South African medical aids (Discovery Health, Gems, Bonitas, Medscheme, etc.), self-paying private patients, and COIDA (Compensation for Occupational Injuries and Diseases) cases are accepted."
             },
             {
               title: "Do I need a doctor's referral to book a consultation?",
-              description: "Self-referrals are welcome. Professional medical referrals are accepted via letter or phone call."
+              description: "Self-referrals are welcome. Medical practitioner referrals from general practitioners or specialists are accepted via phone, letter, or direct email."
             },
             {
               title: "How are urgent surgical emergencies handled?",
-              description: "For urgent clinical matters, healthcare practitioners and patients may contact our dedicated clinician line at 0828203423."
+              description: "For acute hand trauma or urgent clinical cases, healthcare practitioners and patients may contact our dedicated clinician line directly."
             },
             {
-              title: "Where are practice locations and sessional rooms situated?",
-              description: "Primary consultations are at Netcare N17 Hospital in Springs, with additional sessions at Netcare Sunward Park and Life Dalview Hospital."
+              title: "Where are practice consultation rooms located?",
+              description: "Primary consultations take place at Netcare N17 Hospital in Springs, with additional sessional rooms at Netcare Sunward Park and Life Dalview Hospital."
             }
           ]}
         />
@@ -192,38 +222,41 @@ export default function HomePage() {
         <ContactDarkFormCardTerminal
           label="Direct Contact"
           title="Schedule your specialist consultation"
-          description="Contact receptionist Faith for appointments, surgical enquiries, and medical practitioner referrals."
-          itemsTitle="What happens next"
+          description="Contact receptionist Faith to request an appointment, surgical enquiry, or professional medical referral."
+          itemsTitle="Consultation Steps"
           items={[
-            "Faith contacts you to confirm appointment details",
-            "Bring your medical aid details and referral notes",
-            "Comprehensive clinical examination in Springs"
+            "Reception confirms appointment time and facility location",
+            "Bring your South African ID, medical aid details, and referral notes",
+            "Comprehensive clinical examination and educational anatomy discussion"
           ]}
-          note="All medical aids & COIDA accepted"
+          note="All South African medical aids & COIDA accepted"
           topics={[
             "Hand & wrist trauma",
-            "Nerve compression",
-            "Paediatric surgery",
-            "Professional referral"
+            "Carpal or cubital tunnel release",
+            "Paediatric hand surgery",
+            "De Quervain's release",
+            "Tendon transfers",
+            "Thumb CMC joint arthritis",
+            "General practitioner referral"
           ]}
-          submitText="Request Booking"
+          submitText="Request Consultation"
           labels={{
             name: "Full name",
-            role: "Patient or Doctor",
+            role: "Patient or Referring Doctor",
             phone: "Phone number",
             email: "Email address",
-            company: "Medical aid or Practice",
-            topic: "Reason for consultation"
+            company: "Medical aid or Practice name",
+            topic: "Surgical enquiry area"
           }}
           placeholders={{
-            name: "e.g. Jessica Barnes",
+            name: "e.g. Dr Phumza Mshuqwana Patient",
             role: "e.g. Patient or Referring GP",
-            phone: "0823076522",
+            phone: "0828203423",
             email: "reception@drmshuqwana.co.za",
-            company: "e.g. Discovery Health",
-            topic: "Select your surgical enquiry area"
+            company: "e.g. Discovery Health / Private",
+            topic: "Select surgical enquiry area"
           }}
-          successText="Thank you. Receptionist Faith will contact you shortly to confirm your consultation."
+          successText="Thank you. Receptionist Faith will contact you shortly to confirm your consultation schedule."
           sendingText="Sending request..."
           errorText="Unable to send. Please call 0113651565 directly."
         />
