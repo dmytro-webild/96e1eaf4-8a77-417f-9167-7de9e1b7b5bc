@@ -97,8 +97,8 @@ export default function HomePage() {
               title: "Paediatric Hand Surgery",
               description: "Meticulous reconstructive procedures for paediatric upper limb congenital differences, including polydactyly correction and syndactyly web separation.",
               anatomyTag: "Polydactyly & Syndactyly Reconstruction",
-              imageSrc: "photo://paediatric hand surgery polydactyly syndactyly anatomical diagram",
-              imageAlt: "Paediatric hand anatomy illustration",
+              imageSrc: "https://img.b2bpic.net/free-photo/skeleton-lying-with-hand-leg-up_23-2147908313.jpg",
+              imageAlt: "Skeleton lying with hand and leg up",
               cta: {
                 text: "Book consultation",
                 href: "#contact"
@@ -121,8 +121,8 @@ export default function HomePage() {
               title: "Reconstructive Tendon Transfers",
               description: "Reconstructive tendon and nerve transfers to re-establish active finger motion, thumb opposition, and precision pinch strength after nerve injury.",
               anatomyTag: "Flexor & Extensor Reconstructive Pathways",
-              imageSrc: "photo://human hand tendon transfer anatomical diagram",
-              imageAlt: "Tendon transfer anatomical illustration",
+              imageSrc: "https://img.b2bpic.net/free-photo/osteopathy-patient-getting-treatment-massage_23-2149159094.jpg",
+              imageAlt: "human hand tendon transfer anatomical diagram",
               cta: {
                 text: "Book consultation",
                 href: "#contact"
@@ -133,8 +133,8 @@ export default function HomePage() {
               title: "Thumb CMC Arthritis",
               description: "Surgical trapeziectomy, ligament reconstruction, tendon interposition, and non-operative management of painful basal joint carpo-metacarpal arthritis.",
               anatomyTag: "Trapeziometacarpal Saddle Joint",
-              imageSrc: "photo://thumb cmc joint arthritis anatomical illustration",
-              imageAlt: "Thumb carpo-metacarpal joint arthritis anatomical diagram",
+              imageSrc: "https://img.b2bpic.net/free-photo/osteopathy-patient-getting-treatment-massage_23-2149159094.jpg",
+              imageAlt: "thumb cmc joint arthritis anatomical illustration",
               cta: {
                 text: "Book consultation",
                 href: "#contact"
