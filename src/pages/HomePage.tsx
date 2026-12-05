@@ -121,7 +121,7 @@ export default function HomePage() {
               title: "Reconstructive Tendon Transfers",
               description: "Reconstructive tendon and nerve transfers to re-establish active finger motion, thumb opposition, and precision pinch strength after nerve injury.",
               anatomyTag: "Flexor & Extensor Reconstructive Pathways",
-              imageSrc: "https://img.b2bpic.net/free-photo/osteopathy-patient-getting-treatment-massage_23-2149159094.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/osteopathy-patient-getting-treatment-massage_23-2149159094.jpg?_wi=1",
               imageAlt: "human hand tendon transfer anatomical diagram",
               cta: {
                 text: "Book consultation",
@@ -133,7 +133,7 @@ export default function HomePage() {
               title: "Thumb CMC Arthritis",
               description: "Surgical trapeziectomy, ligament reconstruction, tendon interposition, and non-operative management of painful basal joint carpo-metacarpal arthritis.",
               anatomyTag: "Trapeziometacarpal Saddle Joint",
-              imageSrc: "https://img.b2bpic.net/free-photo/osteopathy-patient-getting-treatment-massage_23-2149159094.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/osteopathy-patient-getting-treatment-massage_23-2149159094.jpg?_wi=2",
               imageAlt: "thumb cmc joint arthritis anatomical illustration",
               cta: {
                 text: "Book consultation",
