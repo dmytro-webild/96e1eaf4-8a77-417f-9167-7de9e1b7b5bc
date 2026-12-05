@@ -120,7 +120,7 @@ void main(){
   vec3 pa = shape(ka, ca, ga, fa), pb = shape(kb, cb, gb, fb);
   vec3 p = mix(pa, pb, local);
   float mid = sin(local * 3.14159) * uCalm;
-  p += (vec3(hash(aSeed.x * 91.), hash(aSeed.y * 37.), hash(aSeed.x * 13. + aSeed.y)) - .5) * mid * 3.;
+  p += (vec3(hash(aSeed.x * 91.), hash(aSeed.y * 37.), hash(aSeed.x * 13. + aSeed.y)) - .5) * mid * 0.4;
   vec3 col = mix(ca, cb, local); float glow = mix(ga, gb, local);
   vec4 wp = modelMatrix * vec4(p, 1.);
   vec2 d = wp.xy - uPointer.xy; float fall = exp(-dot(d, d) * 1.6) * uPower;

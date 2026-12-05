@@ -36,7 +36,7 @@ const FooterNotchReveal = ({ brand, logoSrc, note, columns = [], socials = [], c
             <div className="flex min-w-0 flex-col items-start gap-[clamp(1.5rem,3vw,2.5rem)] lg:col-span-4">
               <a href="#" className="block max-w-full">
                 {logoSrc ? (
-                  <Media src={logoSrc} alt={brand} loading="lazy" decoding="async" className="h-[2.4rem] w-auto max-w-[14rem] object-contain" />
+                  <Media src={logoSrc} alt={brand} loading="lazy" decoding="async" className="h-[3.75rem] sm:h-[4.25rem] w-auto max-w-[16rem] object-contain" />
                 ) : (
                   <p className="text-[length:var(--text-h3)] font-medium leading-none tracking-[-0.03em] [overflow-wrap:anywhere]">{brand}</p>
                 )}

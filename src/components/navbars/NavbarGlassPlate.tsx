@@ -35,9 +35,11 @@ const NavbarGlassPlate = ({ brand, logoSrc, navItems, primaryButton, secondaryBu
         className="fixed inset-x-0 top-[1.5625rem] z-50 flex justify-center px-[var(--gutter)] lg:top-[2.875rem]"
       >
         <div className="flex w-full max-w-[58.75rem] items-center justify-between gap-[clamp(0.75rem,1.6vw,1.5rem)] rounded-[var(--radius)] bg-deep/30 p-[0.5rem] pl-[1rem] text-deep-foreground backdrop-blur-[30px] lg:p-[1.125rem]">
-          <a href="#" className="flex min-w-0 shrink-0 items-center gap-[0.5rem]"><img src={"https://storage.googleapis.com/webild/users/user_3MywIX0FuDFkHMrkLV3FLjCphYb/uploaded-1796458185252-unwrfpao.jpg"} alt={"Dr Phumza Mshuqwana"} decoding="async" className="block h-[2.25rem] w-auto max-w-[9rem] shrink-0 object-contain" /><div className="hidden">
+          <a href="#" className="flex min-w-0 shrink-0 items-center gap-[0.75rem]">
+            <img src={"https://storage.googleapis.com/webild/users/user_3MywIX0FuDFkHMrkLV3FLjCphYb/uploaded-1796458185252-unwrfpao.jpg"} alt={"Dr Phumza Mshuqwana Practice Logo"} decoding="async" className="block h-[3.25rem] sm:h-[3.75rem] w-auto max-w-[14rem] shrink-0 object-contain rounded-sm" />
+            <div className="hidden">
             {logoSrc ? (
-              <img src={logoSrc} alt={brand} loading="eager" decoding="async" className="h-[1.6rem] w-auto max-w-[9rem] object-contain" />
+              <img src={logoSrc} alt={brand} loading="eager" decoding="async" className="h-[3.25rem] w-auto max-w-[14rem] object-contain" />
             ) : (
               <p className="truncate text-[length:var(--text-body-lg)] font-medium leading-none tracking-[-0.03em] pb-[0.2em] -mb-[0.2em]">{brand}</p>
             )}
