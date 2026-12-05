@@ -224,10 +224,26 @@ const ContactDarkFormCardTerminal = ({
                   />
                 )}
               </motion.div>
-              <motion.div {...fieldMotion(reduce, 6)} className="mt-[clamp(0.25rem,1vw,0.75rem)] flex flex-col gap-3">
+              <motion.div {...fieldMotion(reduce, 6)} className="mt-2 flex flex-col gap-3">
+                <div className="flex items-start gap-3 border-t border-deep-foreground/15 pt-4">
+                  <input
+                    id={`${uid}-popia`}
+                    name="popia_consent"
+                    type="checkbox"
+                    required
+                    disabled={form.sent}
+                    className="mt-1 size-4 shrink-0 rounded border-deep-foreground/40 bg-transparent text-accent focus:ring-accent"
+                  />
+                  <label htmlFor={`${uid}-popia`} className="text-[length:var(--text-small)] leading-[1.35] text-deep-foreground/80 [overflow-wrap:anywhere]">
+                    I consent to the collection and secure processing of my details in accordance with South Africa's Protection of Personal Information Act (POPIA) for healthcare consultation scheduling purposes.
+                  </label>
+                </div>
                 <button type="submit" disabled={form.sent || form.sending} aria-live="polite" className="btn-primary min-h-[3.6875rem] w-full tracking-[0.12375rem] before:bg-deep-foreground hover:text-deep focus-visible:text-deep disabled:cursor-default disabled:opacity-60">
                   <p className="btn-label">{form.sending ? sendingText : form.failed ? errorText : submitText}</p>
                 </button>
+                <p className="text-center font-mono text-[length:var(--text-label)] leading-[1.3] text-deep-foreground/60">
+                  Educational Notice: Visual anatomy references assist patient understanding and do not substitute clinical consultation or diagnostic assessment.
+                </p>
                 <AnimatePresence>
                   {form.sent && (
                     <motion.p

@@ -2,6 +2,7 @@ import { logistics } from "./logistics";
 import { tech } from "./tech";
 import { energy } from "./energy";
 import { health } from "./health";
+import { handAnatomy } from "./handAnatomy";
 import { finance } from "./finance";
 import { architecture } from "./architecture";
 import { auto } from "./auto";
@@ -19,6 +20,7 @@ export const PARTICLE_SETS: Record<string, ParticleSet> = {
   tech,
   energy,
   health,
+  handAnatomy,
   finance,
   architecture,
   auto,
