@@ -4,8 +4,7 @@ import { clsx, type ClassValue } from "clsx";
 import { twMerge } from "tailwind-merge";
 import { useKitMotion } from "@/components/kit/kitMotion";
 import NickhoOdometer from "@/components/kit/NickhoOdometer";
-import LiquidGlassCarousel, { type LiquidGlassItem } from "@/components/library/osmo/sliders/LiquidGlassCarousel";
-import GradientWaveText from "@/components/showcase/GradientWaveText";
+import Arc3DCardSlider, { type ArcCardItem } from "@/components/showcase/Arc3DCardSlider";
 
 const cn = (...inputs: ClassValue[]) => twMerge(clsx(inputs));
 
@@ -20,37 +19,32 @@ type GalleryParticleYardProps = {
   className?: string;
 };
 
-const defaultGalleryItems: LiquidGlassItem[] = [
+const defaultGalleryItems: ArcCardItem[] = [
   {
     image: "https://storage.googleapis.com/webild/users/user_3MywIX0FuDFkHMrkLV3FLjCphYb/uploaded-1796467920889-na188ba3.jpg",
     title: "Operating Theatre Surgery",
     subtitle: "Meticulous upper limb reconstructive procedures",
-    href: "#contact"
-  },
-  {
-    image: "https://storage.googleapis.com/webild/users/user_3MywIX0FuDFkHMrkLV3FLjCphYb/uploaded-1796467920890-qttwv5af.jpg",
-    title: "Microsurgical Expertise",
-    subtitle: "Tendon and peripheral nerve reconstruction",
-    href: "#contact"
   },
   {
     image: "https://storage.googleapis.com/webild/users/user_3MywIX0FuDFkHMrkLV3FLjCphYb/uploaded-1796461157560-9hewoc1t.jpg",
     title: "Hand & Wrist Trauma Care",
     subtitle: "Precision fracture realignment & soft tissue repair",
-    href: "#contact"
-  },
-  {
-    image: "https://storage.googleapis.com/webild/users/user_3MywIX0FuDFkHMrkLV3FLjCphYb/uploaded-1796461157561-v7n70vxw.jpg",
-    title: "Nerve Decompression",
-    subtitle: "Carpal and cubital tunnel relief",
-    href: "#contact"
   },
   {
     image: "https://storage.googleapis.com/webild/users/user_3MywIX0FuDFkHMrkLV3FLjCphYb/uploaded-1796458186058-7oxbw2dp.jpg",
     title: "Dr Phumza Mshuqwana",
     subtitle: "FC Orth (SA) | MBChB | MMed",
-    href: "#contact"
-  }
+  },
+  {
+    image: "https://storage.googleapis.com/webild/users/user_3MywIX0FuDFkHMrkLV3FLjCphYb/uploaded-1796461157561-v7n70vxw.jpg",
+    title: "Nerve Decompression",
+    subtitle: "Carpal and cubital tunnel relief",
+  },
+  {
+    image: "https://storage.googleapis.com/webild/users/user_3MywIX0FuDFkHMrkLV3FLjCphYb/uploaded-1796467920890-qttwv5af.jpg",
+    title: "Microsurgical Expertise",
+    subtitle: "Tendon and peripheral nerve reconstruction",
+  },
 ];
 
 const columns = (count: number) => {
@@ -78,27 +72,17 @@ const GalleryParticleYard = ({
       <div className="mx-auto flex w-[var(--container)] flex-col">
         <div className="mx-auto flex max-w-[56rem] flex-col items-center text-center">
           {label && <p className="text-[length:var(--text-body-lg)] leading-[1.3] text-[color-mix(in_srgb,var(--deep-foreground)_65%,var(--deep))]">{label}</p>}
-          <GradientWaveText
-            as="h2"
-            waveColor="var(--accent,#38bdf8)"
-            className={cn("max-w-[16em] text-balance text-[length:var(--text-h1)] leading-[1] tracking-[var(--heading-tracking)] [font-family:var(--font-heading)] [font-weight:var(--heading-weight)] [overflow-wrap:anywhere]", label && "mt-[clamp(0.75rem,1.4vw,1.25rem)]")}
-          >
+          <h2 className={cn("max-w-[16em] text-balance text-[length:var(--text-h1)] leading-[1] tracking-[var(--heading-tracking)] [font-family:var(--font-heading)] [font-weight:var(--heading-weight)] [overflow-wrap:anywhere]", label && "mt-[clamp(0.75rem,1.4vw,1.25rem)]")}>
             {title}
-          </GradientWaveText>
+          </h2>
           {description && (
-            <GradientWaveText
-              as="p"
-              waveColor="var(--accent,#38bdf8)"
-              className="mt-[clamp(1.25rem,2.4vw,2rem)] max-w-[40rem] text-pretty text-[length:var(--text-body)] leading-[1.4] tracking-[0.02em] text-[color-mix(in_srgb,var(--deep-foreground)_65%,var(--deep))]"
-            >
+            <p className="mt-[clamp(1.25rem,2.4vw,2rem)] max-w-[40rem] text-pretty text-[length:var(--text-body)] leading-[1.4] tracking-[0.02em] text-[color-mix(in_srgb,var(--deep-foreground)_65%,var(--deep))]">
               {description}
-            </GradientWaveText>
+            </p>
           )}
         </div>
 
-        <div className="my-8 rounded-2xl overflow-hidden shadow-2xl border border-accent/20 bg-background/5">
-          <LiquidGlassCarousel items={defaultGalleryItems} />
-        </div>
+        <Arc3DCardSlider items={defaultGalleryItems} defaultActiveIndex={3} />
 
         {items.length > 0 && (
           <ul ref={listRef} className={cn("grid gap-x-[var(--gap)] gap-y-[clamp(1.75rem,3vw,2.5rem)] mt-8", columns(items.length))}>
