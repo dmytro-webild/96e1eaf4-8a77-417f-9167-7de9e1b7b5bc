@@ -7,7 +7,7 @@ import FaqLimeAccordion from "@/components/sections/faq/FaqLimeAccordion";
 import PracticeLocationsMap from "@/components/sections/locations/PracticeLocationsMap";
 import ContactDarkFormCardTerminal from "@/components/sections/contact/ContactDarkFormCardTerminal";
 import ParticleYardStage from "@/components/kit/ParticleYardStage";
-import LoaderNotchSplit from "@/components/loaders/LoaderNotchSplit";
+import ColumnWipeLoader from "@/components/showcase/ColumnWipeLoader";
 
 export default function HomePage() {
   return (
@@ -17,9 +17,7 @@ export default function HomePage() {
         variant="handAnatomy"
       />
 
-      <LoaderNotchSplit
-        brand="Dr Phumza Mshuqwana"
-      />
+      <ColumnWipeLoader />
 
       <div id="home" data-webild-section="HeroParticleTruck" data-webild-section-id="HeroParticleTruck-1" data-section="home" data-scene>
         <HeroParticleTruck
