@@ -24,11 +24,11 @@ export interface LiquidGlassCarouselProps {
 }
 
 const defaultItems: LiquidGlassItem[] = [
-  { image: "https://images.pexels.com/photos/31783554/pexels-photo-31783554.jpeg?auto=compress&cs=tinysrgb&w=1200", title: "Northbound", subtitle: "Fjord Route Field Guide" },
-  { image: "https://images.pexels.com/photos/8112139/pexels-photo-8112139.jpeg?auto=compress&cs=tinysrgb&w=800", title: "Field Notes", subtitle: "Moving Weather Study" },
-  { image: "https://images.pexels.com/photos/35899861/pexels-photo-35899861.jpeg?auto=compress&cs=tinysrgb&w=1200", title: "Granite", subtitle: "Vertical Face Record" },
-  { image: "https://images.pexels.com/photos/6684785/pexels-photo-6684785.jpeg?auto=compress&cs=tinysrgb&w=1200", title: "Long Road", subtitle: "Horizon Line Journal" },
-  { image: "https://images.pexels.com/photos/18087454/pexels-photo-18087454.jpeg?auto=compress&cs=tinysrgb&w=800", title: "Shoreline", subtitle: "Dusk Coast Editorial" },
+  { image: "https://img.b2bpic.net/free-photo/sea-surrounded-by-rocky-mountains-covered-snow-reflecting-water-iceland_181624-11027.jpg", title: "Northbound", subtitle: "Fjord Route Field Guide" },
+  { image: "https://img.b2bpic.net/free-photo/low-angle-shot-trees-front-beautiful-rocky-cliffs_181624-18521.jpg", title: "Field Notes", subtitle: "Moving Weather Study" },
+  { image: "https://img.b2bpic.net/free-photo/minimalist-photorealistic-nature-road_23-2150952973.jpg", title: "Granite", subtitle: "Vertical Face Record" },
+  { image: "https://img.b2bpic.net/free-photo/mesmerizing-view-sunset-rocky-seashore-kap-geinitzort-rostock-germany_181624-43325.jpg", title: "Long Road", subtitle: "Horizon Line Journal" },
+  { image: "https://img.b2bpic.net/free-photo/natural-beach-background_23-2147819067.jpg", title: "Shoreline", subtitle: "Dusk Coast Editorial" },
 ];
 
 const vertexShader = `
