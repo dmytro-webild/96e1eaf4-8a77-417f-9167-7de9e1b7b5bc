@@ -40,13 +40,10 @@ export default function HomePage() {
 
       <div id="about" data-webild-section="AboutCentredStatementLogos" data-webild-section-id="AboutCentredStatementLogos-1" data-section="about">
         <AboutCentredStatementLogos
-          label="Surgical Distinction & Training"
-          title="Dedicated upper limb expertise grounded in fellowship microsurgical training"
+          label="Surgical Distinction & Practice Locations"
+          title="Dedicated upper limb expertise across three Gauteng hospitals"
           description="Dr Phumza Mshuqwana provides specialized clinical and surgical care across leading Gauteng hospital facilities, focusing on hand, wrist, peripheral nerve, and reconstructive surgery."
           items={[
-            {
-              name: "HPCSA MP0700614"
-            },
             {
               name: "Netcare N17 (Springs)"
             },
@@ -55,9 +52,6 @@ export default function HomePage() {
             },
             {
               name: "Life Dalview Hospital"
-            },
-            {
-              name: "Baragwanath Fellowship"
             }
           ]}
         />

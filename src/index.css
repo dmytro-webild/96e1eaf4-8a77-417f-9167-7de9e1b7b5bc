@@ -30,8 +30,8 @@
   --muted-foreground: #b0a790;
   --accent: var(--background-accent);
   --accent-foreground: #252525;
-  --deep: #000000;
-  --deep-foreground: #8093d2;
+  --deep: #08083f;
+  --deep-foreground: #ffffff;
   --destructive: #fb6b3c;
   --destructive-foreground: #052424;
   --border: #1f2858;

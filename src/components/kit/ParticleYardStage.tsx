@@ -593,12 +593,12 @@ export default function ParticleYardStage({ introDelay = 0, variant = "logistics
     <div
       ref={wrapRef}
       aria-hidden="true"
-      className={`pointer-events-none fixed inset-0 -z-10 bg-[color-mix(in_oklab,var(--deep),black_72%)] [clip-path:inset(100%)] ${className ?? ""}`}
+      className={`pointer-events-none fixed inset-0 -z-10 bg-[var(--background)] [clip-path:inset(100%)] ${className ?? ""}`}
     >
       <div
         ref={skyRef}
         className="absolute inset-0 transition-opacity duration-[600ms]"
-        style={{ background: "radial-gradient(90% 55% at 62% 58%, color-mix(in oklab, var(--deep), var(--accent) 22%) 0%, color-mix(in oklab, var(--deep), black 15%) 32%, color-mix(in oklab, var(--deep), black 55%) 62%, color-mix(in oklab, var(--deep), black 72%) 100%)" }}
+        style={{ background: "radial-gradient(90% 55% at 62% 58%, color-mix(in oklab, var(--background), var(--accent) 18%) 0%, color-mix(in oklab, var(--background), black 10%) 35%, color-mix(in oklab, var(--background), black 25%) 65%, var(--background) 100%)" }}
       />
       <canvas ref={canvasRef} className="absolute inset-0 block size-full" />
     </div>
