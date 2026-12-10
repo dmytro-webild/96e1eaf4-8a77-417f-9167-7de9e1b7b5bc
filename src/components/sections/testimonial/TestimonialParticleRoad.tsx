@@ -2,8 +2,8 @@ import { motion, useReducedMotion } from "motion/react";
 import { clsx, type ClassValue } from "clsx";
 import { twMerge } from "tailwind-merge";
 import { useKitMotion } from "@/components/kit/kitMotion";
-import TerminalTitleSweep from "@/components/kit/TerminalTitleSweep";
 import Media from "@/components/kit/Media";
+import GradientWaveText from "@/components/showcase/GradientWaveText";
 
 const cn = (...inputs: ClassValue[]) => twMerge(clsx(inputs));
 
@@ -42,13 +42,13 @@ const TestimonialParticleRoad = ({
         <figure className="mx-auto flex w-[var(--container)] flex-col items-center text-center">
           {label && <p className="text-[length:var(--text-body-lg)] font-mono uppercase tracking-widest text-accent/90">{label}</p>}
           <blockquote className={cn("max-w-[22em] text-[length:var(--text-h2)]", label && "mt-[clamp(0.75rem,1.4vw,1.25rem)]")}>
-            <TerminalTitleSweep
-              tag="p"
-              text={`“${text}”`}
-              from="color-mix(in srgb, var(--deep-foreground) 30%, var(--deep))"
-              final="var(--deep-foreground)"
+            <GradientWaveText
+              as="p"
+              waveColor="var(--accent,#38bdf8)"
               className="text-balance leading-[1.2] tracking-[-0.03em] [font-family:var(--font-heading)] [font-weight:var(--heading-weight)] [overflow-wrap:anywhere]"
-            />
+            >
+              {`“${text}”`}
+            </GradientWaveText>
           </blockquote>
           <motion.figcaption
             initial={reduce ? false : { opacity: 0, y: 16 }}

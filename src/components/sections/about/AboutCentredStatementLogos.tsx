@@ -2,8 +2,8 @@ import { useRef, type CSSProperties } from "react";
 import { motion, useInView, useReducedMotion } from "motion/react";
 import { clsx, type ClassValue } from "clsx";
 import { twMerge } from "tailwind-merge";
-import TerminalTitleSweep from "@/components/kit/TerminalTitleSweep";
 import Media from "@/components/kit/Media";
+import GradientWaveText from "@/components/showcase/GradientWaveText";
 
 const cn = (...inputs: ClassValue[]) => twMerge(clsx(inputs));
 
@@ -48,20 +48,21 @@ const AboutCentredStatementLogos = ({ label, title, description, items = [], ari
     <section aria-label={ariaLabel ?? title} className={cn("relative bg-background py-[var(--section-space)] text-foreground", className)}>
       <div className="mx-auto flex w-[var(--container)] flex-col items-center text-center">
         {label && <p className="text-[length:var(--text-body-lg)] leading-[1.3] text-muted-foreground">{label}</p>}
-        <TerminalTitleSweep
-          text={title}
-          className={cn("max-w-[16em] text-[length:var(--text-h1)] leading-none tracking-[-0.05em] text-balance", label && "mt-[clamp(0.75rem,1.4vw,1.25rem)]")}
-        />
+        <GradientWaveText
+          as="h2"
+          waveColor="var(--accent,#38bdf8)"
+          className={cn("max-w-[16em] text-[length:var(--text-h1)] leading-none tracking-[-0.05em] text-balance [font-family:var(--font-heading)] [font-weight:var(--heading-weight)]", label && "mt-[clamp(0.75rem,1.4vw,1.25rem)]")}
+        >
+          {title}
+        </GradientWaveText>
         {description && (
-          <motion.p
-            initial={reduce ? false : { opacity: 0, y: 12 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true, margin: "0px 0px -15% 0px" }}
-            transition={{ duration: 0.9, ease: EXPO_OUT, delay: 0.2 }}
+          <GradientWaveText
+            as="p"
+            waveColor="var(--accent,#38bdf8)"
             className="mt-[clamp(1.25rem,2.4vw,2rem)] max-w-[40rem] text-[length:var(--text-body)] leading-[1.45] tracking-[0.02em] text-muted-foreground text-pretty"
           >
             {description}
-          </motion.p>
+          </GradientWaveText>
         )}
       </div>
 
