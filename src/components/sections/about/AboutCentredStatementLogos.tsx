@@ -43,7 +43,6 @@ const AboutCentredStatementLogos = ({ label, title, description, items = [], ari
   const visible = useInView(gridRef);
   const still = !!reduce || !visible;
   const logos = items.slice(0, 5);
-  const odd = logos.length > 1 && logos.length % 2 === 1;
 
   return (
     <section aria-label={ariaLabel ?? title} className={cn("relative bg-background py-[var(--section-space)] text-foreground", className)}>
@@ -72,9 +71,9 @@ const AboutCentredStatementLogos = ({ label, title, description, items = [], ari
           style={{ "--cols": logos.length } as CSSProperties}
         >
           <div aria-hidden="true" className="pointer-events-none absolute left-1/2 top-0 h-px w-screen max-w-[calc(100vw-2*var(--gutter))] -translate-x-1/2 bg-[linear-gradient(90deg,transparent,var(--border)_15%,var(--border)_85%,transparent)]" />
-          <ul ref={gridRef} className={cn("grid border-l border-border lg:grid-cols-[repeat(var(--cols),minmax(0,1fr))]", logos.length === 1 ? "grid-cols-1" : "grid-cols-2")}>
+          <ul ref={gridRef} className={cn("grid border-l border-border", logos.length === 3 ? "grid-cols-1 md:grid-cols-3" : logos.length === 1 ? "grid-cols-1" : "grid-cols-1 sm:grid-cols-2 lg:grid-cols-[repeat(var(--cols),minmax(0,1fr))]")}>
             {logos.map((item, i) => (
-              <li key={`${i}-${item.name}`} className={cn("relative flex items-center justify-center border-b border-r border-border p-[14%] @container", logos.length === 1 ? "aspect-[2/1] lg:aspect-square" : "aspect-square")}>
+              <li key={`${i}-${item.name}`} className={cn("relative flex items-center justify-center border-b border-r border-border p-[10%] @container", logos.length === 1 ? "aspect-[2/1] lg:aspect-square" : logos.length === 3 ? "aspect-[2.5/1] md:aspect-square" : "aspect-square")}>
                 <Cross index={i} still={still} />
                 <motion.div
                   className="flex h-full w-full items-center justify-center"
@@ -90,11 +89,6 @@ const AboutCentredStatementLogos = ({ label, title, description, items = [], ari
                 </motion.div>
               </li>
             ))}
-            {odd && (
-              <li aria-hidden="true" className="relative aspect-square border-b border-r border-border lg:hidden">
-                <Cross index={logos.length} still={still} />
-              </li>
-            )}
           </ul>
         </div>
       )}
